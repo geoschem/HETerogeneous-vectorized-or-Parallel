@@ -2,6 +2,7 @@
 
 ## [Unreleased] - TBD
 ## Added
+- Updated CMakeLists.txt to allow building on MacOS
 - Added CMake files to enable cmake build
 - Added changelog
 - Added .gitignore
